@@ -59,18 +59,18 @@ approach reduces search time complexity and handles the task efficiently, especi
 
 The slides below illustrate the steps of the solution in detail:
 
-![Solution 1](./images/solutions/longest_common_prefix_solution_1.png)
-![Solution 2](./images/solutions/longest_common_prefix_solution_2.png)
-![Solution 3](./images/solutions/longest_common_prefix_solution_3.png)
-![Solution 4](./images/solutions/longest_common_prefix_solution_4.png)
-![Solution 5](./images/solutions/longest_common_prefix_solution_5.png)
-![Solution 6](./images/solutions/longest_common_prefix_solution_6.png)
-![Solution 7](./images/solutions/longest_common_prefix_solution_7.png)
-![Solution 8](./images/solutions/longest_common_prefix_solution_8.png)
-![Solution 9](./images/solutions/longest_common_prefix_solution_9.png)
-![Solution 10](./images/solutions/longest_common_prefix_solution_10.png)
-![Solution 11](./images/solutions/longest_common_prefix_solution_11.png)
-![Solution 12](./images/solutions/longest_common_prefix_solution_12.png)
+![Solution 1](images/solutions/longest_common_prefix_solution_1.png)
+![Solution 2](images/solutions/longest_common_prefix_solution_2.png)
+![Solution 3](images/solutions/longest_common_prefix_solution_3.png)
+![Solution 4](images/solutions/longest_common_prefix_solution_4.png)
+![Solution 5](images/solutions/longest_common_prefix_solution_5.png)
+![Solution 6](images/solutions/longest_common_prefix_solution_6.png)
+![Solution 7](images/solutions/longest_common_prefix_solution_7.png)
+![Solution 8](images/solutions/longest_common_prefix_solution_8.png)
+![Solution 9](images/solutions/longest_common_prefix_solution_9.png)
+![Solution 10](images/solutions/longest_common_prefix_solution_10.png)
+![Solution 11](images/solutions/longest_common_prefix_solution_11.png)
+![Solution 12](images/solutions/longest_common_prefix_solution_12.png)
 
 ### Time Complexity
 
