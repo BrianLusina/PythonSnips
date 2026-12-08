@@ -1,7 +1,7 @@
 import unittest
 from typing import List
 from parameterized import parameterized
-from algorithms.trie.index_pairs_of_a_string import index_pairs
+from algorithms.trees.trie.index_pairs_of_a_string import index_pairs
 
 INDEX_PAIRS_OF_A_STRING = [
     (

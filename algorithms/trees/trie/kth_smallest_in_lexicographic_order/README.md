@@ -41,7 +41,7 @@ on for other numbers. This gives us a prefix tree like structure where each node
 to other numbers by appending digits. If we traverse this tree in lexicographical order, it’s as if we’re listing all
 numbers in their proper order.
 
-![Prefix Tree](./images/solutions/kth_smallest_prefix_tree_overview.png)
+![Prefix Tree](images/solutions/kth_smallest_prefix_tree_overview.png)
 
 ### Intuition
 

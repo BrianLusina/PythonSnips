@@ -3,7 +3,10 @@ from typing import List
 
 from parameterized import parameterized
 
-from algorithms.trie.topkfreqwords import top_k_frequent_words_2, top_k_frequent_words
+from algorithms.trees.trie.topkfreqwords import (
+    top_k_frequent_words_2,
+    top_k_frequent_words,
+)
 
 TOP_K_FREQUENT_WORDS_TEST_CASES = [
     (["i", "love", "leetcode", "i", "love", "coding"], 2, ["i", "love"]),

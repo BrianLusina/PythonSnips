@@ -2,7 +2,7 @@ import unittest
 from typing import List
 from parameterized import parameterized
 from utils.test_utils import custom_test_name_func
-from algorithms.trie.replace_words import (
+from algorithms.trees.trie.replace_words import (
     replace_words_with_prefix_hash,
     replace_words_with_trie,
     replace_words_with_trie_2,

@@ -1,7 +1,7 @@
 import unittest
 from typing import List
 from parameterized import parameterized
-from algorithms.trie.longest_word_with_prefixes import longest_word
+from algorithms.trees.trie.longest_word_with_prefixes import longest_word
 
 LONGEST_WORD_WITH_PREFIXES_TEST_CASES = [
     (["a", "ab", "abc", "abd", "abde"], "abde"),

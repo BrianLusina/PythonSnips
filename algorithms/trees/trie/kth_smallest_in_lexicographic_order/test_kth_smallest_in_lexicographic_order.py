@@ -1,7 +1,7 @@
 import unittest
 from parameterized import parameterized
 from utils.test_utils import custom_test_name_func
-from algorithms.trie.kth_smallest_in_lexicographic_order import (
+from algorithms.trees.trie.kth_smallest_in_lexicographic_order import (
     find_kth_number,
     find_kth_number_2,
     find_kth_number_3,

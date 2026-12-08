@@ -1,6 +1,6 @@
 import unittest
 
-from algorithms.tree_building import Record, build_tree
+from algorithms.trees.tree_building import Record, build_tree
 
 
 class TestBuildingTest(unittest.TestCase):

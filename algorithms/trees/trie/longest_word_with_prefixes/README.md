@@ -18,8 +18,8 @@ A prefix of a string is any leading substring. For example, the prefixes of "app
 
 ## Examples
 
-![Example 1](./images/examples/longest_word_with_prefixes_example_1.png)
-![Example 2](./images/examples/longest_word_with_prefixes_example_2.png)
-![Example 3](./images/examples/longest_word_with_prefixes_example_3.png)
-![Example 4](./images/examples/longest_word_with_prefixes_example_4.png)
-![Example 5](./images/examples/longest_word_with_prefixes_example_5.png)
+![Example 1](images/examples/longest_word_with_prefixes_example_1.png)
+![Example 2](images/examples/longest_word_with_prefixes_example_2.png)
+![Example 3](images/examples/longest_word_with_prefixes_example_3.png)
+![Example 4](images/examples/longest_word_with_prefixes_example_4.png)
+![Example 5](images/examples/longest_word_with_prefixes_example_5.png)

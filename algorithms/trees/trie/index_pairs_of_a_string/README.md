@@ -15,9 +15,9 @@ Return the pairs [i, j] in a sorted order, first by the value of i, and if two p
 
 ## Examples
 
-![Example 1](./images/examples/index_pairs_of_a_string_example_1.png)
-![Example 2](./images/examples/index_pairs_of_a_string_example_2.png)
-![Example 3](./images/examples/index_pairs_of_a_string_example_3.png)
+![Example 1](images/examples/index_pairs_of_a_string_example_1.png)
+![Example 2](images/examples/index_pairs_of_a_string_example_2.png)
+![Example 3](images/examples/index_pairs_of_a_string_example_3.png)
 
 ## Solution
 
